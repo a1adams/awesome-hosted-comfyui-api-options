@@ -1,7 +1,7 @@
 {
   "keyword": "hosted comfyui alternative with api",
   "title": "Hosted ComfyUI API options and alternative deployment models",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-15",
   "capabilityChecks": [
     {
       "key": "restApi",
@@ -116,11 +116,11 @@
         "selfHostedRuntime": true
       },
       "live": {
-        "stars": 149362,
-        "lastPush": "2026-11-30T19:04:57Z",
-        "latestRelease": "v0.46.0",
-        "latestReleaseDate": "2026-11-18",
-        "checkedAt": "2026-11-30"
+        "stars": 151346,
+        "lastPush": "2026-12-15T01:36:20Z",
+        "latestRelease": "v0.49.0",
+        "latestReleaseDate": "2026-12-15",
+        "checkedAt": "2026-12-15"
       }
     },
     {
